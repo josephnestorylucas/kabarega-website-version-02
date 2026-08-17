@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KABAREGA FARM TANZANIA</title>
+  <meta name="description" content="Premium poultry, livestock and organic agriculture from Kabarega Farm — Zumba Village, Boko Mnemela (Kibaha - Tanzania)." />
+
+  <!-- Poppins (same weights as the original src/styles/fonts.css) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" href="assets/img/logo.png" />
+</head>
+
+<body>
+
+  <!-- ══════════════════════════ NAV ══════════════════════════ -->
+  <nav class="kb-nav" id="siteNav">
+    <div class="kb-wrap-7xl kb-px d-flex align-items-center justify-content-between kb-nav-bar">
+
+      <button type="button" class="d-flex align-items-center" style="min-width:0" data-scroll="hero" aria-label="Kabarega Farm — back to top">
+        <img src="assets/img/logo.png" alt="Kabarega Farm" class="kb-nav-logo" />
+      </button>
+
+      <div class="kb-nav-links">
+        <button type="button" class="kb-nav-link" data-scroll="about">About</button>
+        <button type="button" class="kb-nav-link" data-scroll="services">Services</button>
+        <button type="button" class="kb-nav-link" data-scroll="gallery">Gallery</button>
+        <button type="button" class="kb-nav-link" data-scroll="why-us">Why Us</button>
+        <button type="button" class="kb-nav-link" data-scroll="contact">Contact</button>
+        <button type="button" class="kb-btn kb-btn-green kb-btn-nav" data-scroll="contact">Contact Us</button>
+      </div>
+
+      <button type="button" class="kb-nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg class="icon-menu" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        <svg class="icon-close d-none" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+
+    <div class="kb-mobile-menu" id="mobileMenu">
+      <div class="kb-mobile-inner">
+        <button type="button" class="kb-mobile-link" data-scroll="about">About</button>
+        <button type="button" class="kb-mobile-link" data-scroll="services">Services</button>
+        <button type="button" class="kb-mobile-link" data-scroll="gallery">Gallery</button>
+        <button type="button" class="kb-mobile-link" data-scroll="why-us">Why Us</button>
+        <button type="button" class="kb-mobile-link" data-scroll="contact">Contact</button>
+        <button type="button" class="kb-btn kb-btn-green kb-mobile-cta" data-scroll="contact">Contact Us</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════ HERO ══════════════════════════ -->
+  <section id="hero" class="kb-hero">
+    <img src="assets/img/3-1.png" alt="Free-range chickens at Kabarega Farm" class="kb-bg-img" />
+    <div class="kb-overlay kb-hero-overlay"></div>
+
+    <div class="kb-hero-content kb-wrap-3xl">
+      <div class="kb-hero-badge">
+        <svg xmlns="http://www.w3.org/2000/svg" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#22C55E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+        <span>Zumba Village, Boko Mnemela (Kibaha - Tanzania)</span>
+      </div>
+
+      <h1 class="kb-hero-title">
+        Growing Quality.<br />
+        <span style="color:#22C55E">Raising Excellence.</span><br />
+        Farming Sustainably.
+      </h1>
+
+      <p class="kb-hero-lead">
+        Premium poultry, livestock, and organic agriculture from the heart of Tanzania —
+        trusted by families and businesses across the region.
+      </p>
+
+      <div class="kb-hero-actions">
+        <button type="button" class="kb-btn kb-btn-green kb-btn-hero" data-scroll="services">Explore Our Farm</button>
+        <button type="button" class="kb-btn kb-btn-glass kb-btn-hero" data-scroll="contact">Get In Touch</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ STATS ══════════════════════════ -->
+  <section class="kb-bg-primary" id="statsSection">
+    <div class="kb-wrap-5xl kb-stats-grid">
+      <div class="kb-stat">
+        <div class="kb-stat-value"><span data-count="500">0</span>+</div>
+        <div class="kb-stat-label">Birds Raised</div>
+      </div>
+      <div class="kb-stat">
+        <div class="kb-stat-value"><span data-count="400">0</span>+</div>
+        <div class="kb-stat-label">Sheep &amp; Goats</div>
+      </div>
+      <div class="kb-stat">
+        <div class="kb-stat-value"><span data-count="15">0</span> Acres</div>
+        <div class="kb-stat-label">Farmland</div>
+      </div>
+      <div class="kb-stat">
+        <div class="kb-stat-value"><span data-count="90">0</span>%</div>
+        <div class="kb-stat-label">Organic Practices</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ ABOUT ══════════════════════════ -->
+  <section id="about" class="kb-section kb-px">
+    <div class="kb-wrap-6xl kb-about-grid">
+
+      <div class="kb-fade">
+        <p class="kb-eyebrow"><i></i> Our Story</p>
+        <h2 class="kb-about-title">
+          Rooted in the Land,<br />
+          <span>Grown with Purpose</span>
+        </h2>
+        <p class="kb-about-p kb-about-p--lead">
+          Kabarega Farm was established with a singular vision: to bring premium,
+          ethically raised livestock and organic agricultural products to Tanzanian
+          families and businesses. Nestled in Zumba Village, Boko Mnemela (Kibaha - Tanzania), our farm
+          is built on principles of sustainability, quality, and community.
+        </p>
+        <p class="kb-about-p kb-about-p--last">
+          From free-range poultry to healthy goat breeding and our signature
+          organic fertiliser — <em>Dhahabu ya Shamba</em> — every product carries
+          the promise of nature done right.
+        </p>
+
+        <div class="kb-pills">
+          <div class="kb-pill">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            <span>Sustainable Farming</span>
+          </div>
+          <div class="kb-pill">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+            <span>Healthy Livestock</span>
+          </div>
+          <div class="kb-pill">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            <span>Trusted Quality</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="kb-fade kb-about-media" style="transition-delay:120ms">
+        <div class="kb-frame kb-about-media__wide">
+          <img src="assets/img/123.png" alt="Goat grazing at Kabarega Farm" />
+        </div>
+        <div class="kb-frame kb-about-media__small">
+          <img src="assets/img/12-1.png" alt="Goats grazing" />
+        </div>
+        <div class="kb-frame kb-about-media__small">
+          <img src="assets/img/9-1.png" alt="Young goats" />
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ SERVICES ══════════════════════════ -->
+  <section id="services" class="kb-section kb-px kb-bg-deep">
+    <div class="kb-wrap-6xl">
+
+      <div class="kb-fade kb-section-head">
+        <p class="kb-eyebrow kb-eyebrow--center"><i></i> What We Offer <i></i></p>
+        <h2 class="kb-h2 kb-h2-light">Products &amp; Services</h2>
+      </div>
+
+      <div class="kb-services-grid">
+
+        <div class="kb-fade">
+          <article class="kb-service">
+            <div class="kb-service-media">
+              <img src="assets/img/2-2.png" alt="Free-Range Poultry" />
+              <div class="kb-service-media__scrim"></div>
+              <span class="kb-service-badge">Poultry</span>
+            </div>
+            <div class="kb-service-body">
+              <h3 class="kb-service-title">Free-Range Poultry</h3>
+              <p class="kb-service-desc">Ethically raised chickens roaming open pastures, delivering fresh, healthy birds with superior flavor and nutrition.</p>
+              <div class="kb-tags">
+                <span class="kb-tag">Fresh Chickens</span>
+                <span class="kb-tag">Healthy Birds</span>
+                <span class="kb-tag">Ethical Farming</span>
+              </div>
+              <button type="button" class="kb-learn">
+                Learn More
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="kb-fade" style="transition-delay:80ms">
+          <article class="kb-service">
+            <div class="kb-service-media">
+              <img src="assets/img/12-1.png" alt="Goat &amp; Sheep Farming" />
+              <div class="kb-service-media__scrim"></div>
+              <span class="kb-service-badge">Livestock</span>
+            </div>
+            <div class="kb-service-body">
+              <h3 class="kb-service-title">Goat &amp; Sheep Farming</h3>
+              <p class="kb-service-desc">Premium breeding stock and quality livestock raised on sustainable grazing lands with expert animal husbandry.</p>
+              <div class="kb-tags">
+                <span class="kb-tag">Healthy Breeding</span>
+                <span class="kb-tag">Quality Livestock</span>
+                <span class="kb-tag">Sustainable Grazing</span>
+              </div>
+              <button type="button" class="kb-learn">
+                Learn More
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="kb-fade" style="transition-delay:160ms">
+          <article class="kb-service">
+            <div class="kb-service-media">
+              <img src="assets/img/11-1.png" alt="Dhahabu ya Shamba" />
+              <div class="kb-service-media__scrim"></div>
+              <span class="kb-service-badge">Agriculture</span>
+            </div>
+            <div class="kb-service-body">
+              <h3 class="kb-service-title">Dhahabu ya Shamba</h3>
+              <p class="kb-service-desc">The gold of the farm — a natural organic fertiliser from sheep and chicken manure. Enriches soil, boosts yields, supports chemical-free agriculture.</p>
+              <div class="kb-tags">
+                <span class="kb-tag">Organic Fertiliser</span>
+                <span class="kb-tag">Sheep &amp; Chicken Manure</span>
+                <span class="kb-tag">Soil Enrichment</span>
+              </div>
+              <button type="button" class="kb-learn">
+                Learn More
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ GALLERY ══════════════════════════ -->
+  <section id="gallery" class="kb-section kb-px kb-bg-cream">
+    <div class="kb-wrap-6xl">
+
+      <div class="kb-fade kb-section-head">
+        <p class="kb-eyebrow kb-eyebrow--center"><i></i> Farm Life <i></i></p>
+        <h2 class="kb-h2 kb-h2-dark">Gallery</h2>
+      </div>
+
+      <div class="kb-gallery">
+        <div class="kb-frame kb-gallery-hero">
+          <img src="assets/img/17.png" alt="Free-range flock at Kabarega Farm" />
+        </div>
+
+        <div class="kb-gallery-row">
+          <div class="kb-frame kb-gallery-tile">
+            <img src="assets/img/4.png" alt="Goats in the pen" />
+          </div>
+          <div class="kb-frame kb-gallery-tile">
+            <img src="assets/img/12-1.png" alt="Goats grazing" />
+          </div>
+          <div class="kb-frame kb-gallery-tile kb-gallery-tile--wide">
+            <img src="assets/img/11-1.png" alt="Dhahabu ya Shamba fertiliser" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ WHY US ══════════════════════════ -->
+  <section id="why-us" class="kb-section kb-px kb-bg-secondary">
+    <div class="kb-wrap-6xl">
+
+      <div class="kb-fade kb-section-head">
+        <p class="kb-eyebrow kb-eyebrow--center"><i></i> Our Difference <i></i></p>
+        <h2 class="kb-h2 kb-h2-light">Why Choose Kabarega Farms?</h2>
+      </div>
+
+      <div class="kb-why-grid">
+
+        <div class="kb-fade">
+          <div class="kb-why-card">
+            <div class="kb-why-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            </div>
+            <div class="kb-why-card__text">
+              <h3 class="kb-why-title">Sustainable Farming</h3>
+              <p class="kb-why-desc">Eco-conscious practices that protect Tanzania's land for generations to come.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="kb-fade" style="transition-delay:70ms">
+          <div class="kb-why-card">
+            <div class="kb-why-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>
+            </div>
+            <div class="kb-why-card__text">
+              <h3 class="kb-why-title">Healthy Livestock</h3>
+              <p class="kb-why-desc">Rigorous animal welfare standards ensure strong, disease-free animals.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="kb-fade" style="transition-delay:140ms">
+          <div class="kb-why-card">
+            <div class="kb-why-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <div class="kb-why-card__text">
+              <h3 class="kb-why-title">Quality Assurance</h3>
+              <p class="kb-why-desc">Every product meets strict quality benchmarks before reaching our customers.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="kb-fade" style="transition-delay:210ms">
+          <div class="kb-why-card">
+            <div class="kb-why-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></svg>
+            </div>
+            <div class="kb-why-card__text">
+              <h3 class="kb-why-title">Trusted Partner</h3>
+              <p class="kb-why-desc">Long-term relationships built on transparency, reliability, and results.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ CTA BANNER ══════════════════════════ -->
+  <section class="kb-cta kb-px">
+    <img src="assets/img/7-1.png" alt="Kabarega Farm" class="kb-bg-img" />
+    <div class="kb-overlay kb-cta-overlay"></div>
+
+    <div class="kb-wrap-2xl text-center position-relative" style="z-index:10">
+      <div class="kb-fade">
+        <h2 class="kb-cta-title">
+          Ready to Partner with<br />
+          <span>Kabarega Farms?</span>
+        </h2>
+        <p class="kb-cta-lead">
+          Whether you are looking for bulk purchases, long-term supply agreements,
+          or agricultural collaboration — we are ready to grow together.
+        </p>
+        <button type="button" class="kb-btn kb-btn-green kb-btn-cta" data-scroll="contact">Get in Touch</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ CONTACT ══════════════════════════ -->
+  <section id="contact" class="kb-section kb-px kb-bg-cream">
+    <div class="kb-wrap-6xl kb-contact-grid">
+
+      <div class="kb-fade">
+        <div class="kb-contact-logo-row">
+          <img src="assets/img/farm-1-1.png" alt="Kabarega Farm logo" class="kb-contact-logo" />
+        </div>
+        <h2 class="kb-contact-title">Get in Touch</h2>
+
+        <div class="kb-contact-list">
+          <div class="kb-contact-item">
+            <div class="kb-contact-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <div class="kb-contact-label">Address</div>
+              <div class="kb-contact-value">Zumba Village, Boko Mnemela (Kibaha - Tanzania)</div>
+            </div>
+          </div>
+
+          <div class="kb-contact-item">
+            <div class="kb-contact-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div>
+              <div class="kb-contact-label">Phone</div>
+              <div class="kb-contact-value">+255 762 274 919</div>
+            </div>
+          </div>
+
+          <div class="kb-contact-item">
+            <div class="kb-contact-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </div>
+            <div>
+              <div class="kb-contact-label">Email</div>
+              <div class="kb-contact-value">info@kabaregafarm.co.tz</div>
+            </div>
+          </div>
+
+          <div class="kb-contact-item">
+            <div class="kb-contact-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <div class="kb-contact-label">Business Hours</div>
+              <div class="kb-contact-value">Mon – Sat: 7:00 AM – 6:00 PM</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="kb-fade" style="transition-delay:120ms">
+        <form class="kb-form" id="contactForm" novalidate>
+          <h3 class="kb-form-title">Send a Message</h3>
+
+          <div class="kb-form-grid">
+            <div>
+              <label class="kb-label" for="f-name">Name *</label>
+              <input class="kb-input" id="f-name" name="name" type="text" placeholder="Your full name" required />
+            </div>
+            <div>
+              <label class="kb-label" for="f-email">Email *</label>
+              <input class="kb-input" id="f-email" name="email" type="email" placeholder="your@email.com" required />
+            </div>
+            <div>
+              <label class="kb-label" for="f-phone">Phone</label>
+              <input class="kb-input" id="f-phone" name="phone" type="tel" placeholder="+255 7XX XXX XXX" />
+            </div>
+            <div>
+              <label class="kb-label" for="f-subject">Subject *</label>
+              <input class="kb-input" id="f-subject" name="subject" type="text" placeholder="How can we help?" required />
+            </div>
+          </div>
+
+          <div>
+            <label class="kb-label" for="f-message">Message *</label>
+            <textarea class="kb-input" id="f-message" name="message" rows="4" placeholder="Tell us about your needs..." required></textarea>
+          </div>
+
+          <button type="submit" class="kb-submit">Send Message</button>
+        </form>
+
+        <div class="kb-sent d-none" id="formSuccess">
+          <div class="kb-sent-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+          </div>
+          <h3>Message Sent!</h3>
+          <p>Our team will get back to you within 24 hours.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════ FOOTER ══════════════════════════ -->
+  <footer class="kb-footer kb-px">
+    <div class="kb-wrap-6xl">
+
+      <div class="kb-footer-grid">
+
+        <div class="kb-footer-brand">
+          <img src="assets/img/kwhite-1.png" alt="Kabarega Farm" class="kb-footer-logo" />
+          <p class="kb-footer-blurb">
+            Premium agricultural products from the heart of Tanzania. Grown with care, delivered with pride.
+          </p>
+          <div class="kb-socials">
+            <a class="kb-social" href="https://www.facebook.com/share/1BhRMVU2bt/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a class="kb-social" href="https://instagram.com/kabarega_farm" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            </a>
+            <a class="kb-social" href="https://www.tiktok.com/@kabaregafarm" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+            </a>
+            <a class="kb-social" href="#" aria-label="YouTube">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="kb-footer-head">Quick Links</h4>
+          <ul class="kb-footer-list">
+            <li><button type="button" class="kb-footer-link" data-scroll="about">About Us</button></li>
+            <li><button type="button" class="kb-footer-link" data-scroll="services">Services</button></li>
+            <li><button type="button" class="kb-footer-link" data-scroll="gallery">Gallery</button></li>
+            <li><button type="button" class="kb-footer-link" data-scroll="why-us">Why Choose Us</button></li>
+            <li><button type="button" class="kb-footer-link" data-scroll="contact">Contact</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="kb-footer-head">Products</h4>
+          <ul class="kb-footer-list">
+            <li><span class="kb-footer-text">Free-Range Poultry</span></li>
+            <li><span class="kb-footer-text">Goat Farming</span></li>
+            <li><span class="kb-footer-text">Sheep Farming</span></li>
+            <li><span class="kb-footer-text">Dhahabu ya Shamba</span></li>
+          </ul>
+        </div>
+
+        <div class="kb-footer-contact">
+          <h4 class="kb-footer-head">Contact</h4>
+          <ul class="kb-footer-list kb-footer-list--contact">
+            <li class="kb-footer-contact-item">
+              <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+              Zumba Village, Boko Mnemela (Kibaha - Tanzania)
+            </li>
+            <li class="kb-footer-contact-item">
+              <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              +255 762 274 919
+            </li>
+            <li class="kb-footer-contact-item">
+              <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              info@kabaregafarm.co.tz
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="kb-footer-bottom">
+        <p class="kb-footer-fine">© <span id="year">2026</span> Kabarega Farm. All rights reserved.</p>
+        <p class="kb-footer-fine">Zumba Village, Boko Mnemela (Kibaha - Tanzania)</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
